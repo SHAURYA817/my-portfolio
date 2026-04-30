@@ -48,7 +48,7 @@ export default function SumanPortfolio() {
         { name: "Java", icon: "https://skillicons.dev/icons?i=java" },
         { name: "C++", icon: "https://skillicons.dev/icons?i=cpp" },
         { name: "JavaScript", icon: "https://skillicons.dev/icons?i=js" },
-        { name: "C", icon: "https://skillicons.dev/icons?i=c" },
+  
       ],
     },
     {
